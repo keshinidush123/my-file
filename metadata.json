@@ -1,0 +1,6 @@
+{
+  "name": "Files",
+  "description": "A clean Google Files-style file manager with light and dark themes, storage insights, category browsing, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
